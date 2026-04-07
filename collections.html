@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collections — Piclineart</title>
+  <meta name="description" content="Découvrez les collections photo de Piclineart et commandez un tirage." />
+  <link rel="canonical" href="https://placeholder/collections.html" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css?v=1.0.0" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">PICLINEART</a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" data-i18n="nav_home">Accueil</a>
+        <a href="collections.html" class="active" data-i18n="nav_collections">Collections</a>
+        <a href="prestations.html" data-i18n="nav_services">Prestations</a>
+        <a href="about.html" data-i18n="nav_about">À propos</a>
+        <a href="about.html#contact" class="nav-cta" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-switch" id="langSwitch" aria-label="Changer de langue">EN</button>
+        <button class="burger" id="burger" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="section-label" data-i18n="gallery_label">Galerie</p>
+        <h1 data-i18n="gallery_title">Collections photographiques</h1>
+        <p data-i18n="gallery_text">
+          Explorez les thèmes principaux de l’univers Piclineart et commandez le tirage qui vous touche.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <details class="collection-details" open>
+          <summary data-i18n="col_animals">Animaux</summary>
+          <div class="photo-grid">
+            <article class="photo-card">
+              <img src="images/animaux/photo1.jpg" alt="Photo animal 1" loading="lazy">
+              <div class="photo-card-info">
+                <h3>Élan doux</h3>
+                <p data-i18n="price_from">À partir de</p>
+                <strong>29 €</strong>
+                <button class="btn btn-secondary open-photo-modal"
+                  data-title="Élan doux"
+                  data-image="images/animaux/photo1.jpg"
+                  data-collection="Animaux"
+                  data-description-fr="Une scène naturelle, calme et lumineuse."
+                  data-description-en="A calm, natural and luminous scene.">
+                  <span data-i18n="view_and_order">Voir & commander</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="photo-card">
+              <img src="images/animaux/photo2.jpg" alt="Photo animal 2" loading="lazy">
+              <div class="photo-card-info">
+                <h3>Instinct libre</h3>
+                <p data-i18n="price_from">À partir de</p>
+                <strong>29 €</strong>
+                <button class="btn btn-secondary open-photo-modal"
+                  data-title="Instinct libre"
+                  data-image="images/animaux/photo2.jpg"
+                  data-collection="Animaux"
+                  data-description-fr="Un regard brut, une présence silencieuse."
+                  data-description-en="A raw gaze, a silent presence.">
+                  <span data-i18n="view_and_order">Voir & commander</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </details>
+
+        <details class="collection-details">
+          <summary data-i18n="col_sea">Mer</summary>
+          <div class="photo-grid">
+            <article class="photo-card">
+              <img src="images/mer/photo1.jpg" alt="Photo mer 1" loading="lazy">
+              <div class="photo-card-info">
+                <h3>Horizon calme</h3>
+                <p data-i18n="price_from">À partir de</p>
+                <strong>29 €</strong>
+                <button class="btn btn-secondary open-photo-modal"
+                  data-title="Horizon calme"
+                  data-image="images/mer/photo1.jpg"
+                  data-collection="Mer"
+                  data-description-fr="Une ligne simple entre ciel et eau."
+                  data-description-en="A simple line between sky and water.">
+                  <span data-i18n="view_and_order">Voir & commander</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </details>
+
+        <details class="collection-details">
+          <summary data-i18n="col_mountain">Montagne</summary>
+          <div class="photo-grid">
+            <article class="photo-card">
+              <img src="images/montagne/photo1.jpg" alt="Photo montagne 1" loading="lazy">
+              <div class="photo-card-info">
+                <h3>Silence minéral</h3>
+                <p data-i18n="price_from">À partir de</p>
+                <strong>29 €</strong>
+                <button class="btn btn-secondary open-photo-modal"
+                  data-title="Silence minéral"
+                  data-image="images/montagne/photo1.jpg"
+                  data-collection="Montagne"
+                  data-description-fr="Une matière brute, une lumière discrète."
+                  data-description-en="A raw texture, a discreet light.">
+                  <span data-i18n="view_and_order">Voir & commander</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </details>
+
+        <details class="collection-details">
+          <summary data-i18n="col_sunset">Couchers de soleil</summary>
+          <div class="photo-grid">
+            <article class="photo-card">
+              <img src="images/couchers/photo1.jpg" alt="Photo coucher de soleil 1" loading="lazy">
+              <div class="photo-card-info">
+                <h3>Lueur du soir</h3>
+                <p data-i18n="price_from">À partir de</p>
+                <strong>29 €</strong>
+                <button class="btn btn-secondary open-photo-modal"
+                  data-title="Lueur du soir"
+                  data-image="images/couchers/photo1.jpg"
+                  data-collection="Couchers de soleil"
+                  data-description-fr="Une ambiance chaude et suspendue."
+                  data-description-en="A warm and suspended atmosphere.">
+                  <span data-i18n="view_and_order">Voir & commander</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <div class="photo-modal" id="photoModal" aria-hidden="true">
+    <div class="photo-modal-backdrop" id="photoModalBackdrop"></div>
+
+    <div class="photo-modal-content">
+      <button class="photo-modal-close" id="closePhotoModal" aria-label="Fermer">×</button>
+
+      <div class="photo-modal-grid">
+        <div class="photo-modal-image-wrap">
+          <img id="modalImage" src="" alt="">
+        </div>
+
+        <div class="photo-modal-info">
+          <p class="section-label" id="modalCollection"></p>
+          <h2 id="modalTitle"></h2>
+          <p id="modalDescription"></p>
+
+          <ul class="pricing-list">
+            <li><span>Tirage 20x30</span><strong>29 €</strong></li>
+            <li><span>Tirage 30x45</span><strong>49 €</strong></li>
+            <li><span>Tirage 50x70</span><strong>79 €</strong></li>
+            <li><span>Cadre</span><strong>+25 €</strong></li>
+            <li><span>Fichier HD</span><strong>10 €</strong></li>
+          </ul>
+
+          <a href="#orderForm" class="btn btn-primary" id="prefillOrderBtn" data-i18n="order_this_print">Commander ce tirage</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section order-section" id="orderForm">
+    <div class="container narrow">
+      <div class="section-head centered">
+        <div>
+          <p class="section-label" data-i18n="order_label">Commande</p>
+          <h2 data-i18n="order_title">Commander un tirage</h2>
+          <p data-i18n="order_text">
+            Remplissez ce formulaire. La demande sera transmise, puis vous serez recontacté rapidement.
+          </p>
+        </div>
+      </div>
+
+      <form class="order-form" id="orderFormElement">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="fullName" data-i18n="form_name">Nom complet</label>
+            <input type="text" id="fullName" name="fullName" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email" data-i18n="form_email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="country" data-i18n="form_country">Pays</label>
+            <input type="text" id="country" name="country" required>
+          </div>
+
+          <div class="form-group">
+            <label for="photoName" data-i18n="form_photo">Nom de la photo</label>
+            <input type="text" id="photoName" name="photoName" required>
+          </div>
+
+          <div class="form-group">
+            <label for="productType" data-i18n="form_product">Type de produit</label>
+            <select id="productType" name="productType" required>
+              <option value="Tirage papier">Tirage papier</option>
+              <option value="Poster">Poster</option>
+              <option value="Tirage encadré">Tirage encadré</option>
+              <option value="Fichier numérique HD">Fichier numérique HD</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="format" data-i18n="form_format">Format</label>
+            <select id="format" name="format" required>
+              <option value="20x30">20x30</option>
+              <option value="30x45">30x45</option>
+              <option value="50x70">50x70</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="frame" data-i18n="form_frame">Encadrement</label>
+            <select id="frame" name="frame" required>
+              <option value="Sans encadrement">Sans encadrement</option>
+              <option value="Encadré noir">Encadré noir</option>
+              <option value="Encadré bois">Encadré bois</option>
+              <option value="Encadré blanc">Encadré blanc</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="usage" data-i18n="form_usage">Usage</label>
+            <select id="usage" name="usage" required>
+              <option value="Personnel">Personnel</option>
+              <option value="Professionnel">Professionnel</option>
+            </select>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="message" data-i18n="form_message">Message complémentaire</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+          </div>
+        </div>
+
+        <div class="price-preview">
+          <span data-i18n="estimated_price">Prix indicatif</span>
+          <strong id="estimatedPrice">29 €</strong>
+        </div>
+
+        <input type="text" name="website" class="honeypot" tabindex="-1" autocomplete="off">
+
+        <button type="submit" class="btn btn-primary" data-i18n="form_submit">Envoyer la demande</button>
+      </form>
+    </div>
+  </section>
+
+  <div class="success-popup" id="successPopup">
+    <div class="success-popup-content">
+      <h3 data-i18n="popup_title">Demande envoyée</h3>
+      <p data-i18n="popup_text">
+        Merci. Votre demande a bien été transmise. Vous serez recontacté prochainement.
+      </p>
+      <button class="btn btn-secondary" id="closeSuccessPopup" data-i18n="popup_close">Fermer</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">PICLINEART</div>
+        <p data-i18n="footer_text">Photographie d’art, tirages et prestations photo.</p>
+      </div>
+
+      <div>
+        <h3 data-i18n="footer_nav">Navigation</h3>
+        <ul>
+          <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+          <li><a href="collections.html" data-i18n="nav_collections">Collections</a></li>
+          <li><a href="prestations.html" data-i18n="nav_services">Prestations</a></li>
+          <li><a href="about.html" data-i18n="nav_about">À propos</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 data-i18n="footer_contact">Contact</h3>
+        <ul>
+          <li><a href="mailto:piclineart@proton.me">piclineart@proton.me</a></li>
+          <li><a href="https://www.instagram.com/piclineart/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="legal.html" data-i18n="footer_legal">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Piclineart. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js?v=1.0.0"></script>
+</body>
+</html>
